@@ -1,24 +1,21 @@
 # 🏥 Portfolio Health Check
 
-> Generated: **Thu, 03 Dec 2026 00:10:26 GMT** · Duration: **608ms** · Projects: **8**
+> Generated: **Fri, 04 Dec 2026 02:59:50 GMT** · Duration: **570ms** · Projects: **8**
 
 | | Status | Count |
 |---|---|---|
-| 🟢 | Healthy | 1 |
+| 🟢 | Healthy | 0 |
 | 🟡 | Stale | 0 |
-| 🔴 | Offline / Error | 2 |
+| 🔴 | Offline / Error | 3 |
 | ⚪ | Placeholder | 5 |
 
-## 🟢 Healthy
+## 🔴 Offline / Error
 
 ### FaithWorkz
 
 - **URL:** https://faithworkz.qickrapps.au/
-- **HTTP status:** 200
 - **Manifest:** v`1.0.0` (2026-04-13)
-- **Note:** Version not detectable — add /version.json or <meta name="version"> to enable
-
-## 🔴 Offline / Error
+- **Note:** fetch failed
 
 ### YEMS NDIS
 
